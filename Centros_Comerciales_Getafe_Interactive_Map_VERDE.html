@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="content-type"/>
+<script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+<style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+<style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css" rel="stylesheet"/>
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css" rel="stylesheet"/>
+<meta content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<style>
+                #map_85b5d6021d65b476831100cb826742a7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+</head>
+<body>
+<div class="folium-map" id="map_85b5d6021d65b476831100cb826742a7"></div>
+</body>
+<script>
+    
+    
+            var map_85b5d6021d65b476831100cb826742a7 = L.map(
+                "map_85b5d6021d65b476831100cb826742a7",
+                {
+                    center: [40.33, -3.75],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 11,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_85b5d6021d65b476831100cb826742a7);
+
+            
+
+        
+    
+            var tile_layer_c288fe08e4b265fbb98654033b441b02 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+            var tile_layer_0d4e21c21069a0f0c7ff9b1d840153fe = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {"attribution": "Esri", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+            var marker_50037fd0ad2e609433f589cce090462b = L.marker(
+                [40.29579, -3.7464],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_300bae0504fb45b19b970be4cda4c7d5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_09f08f7df5f0143a2db155efd87daed1 = $(`<div id="html_09f08f7df5f0143a2db155efd87daed1" style="width: 100.0%; height: 100.0%;">Getafe3</div>`)[0];
+            popup_300bae0504fb45b19b970be4cda4c7d5.setContent(html_09f08f7df5f0143a2db155efd87daed1);
+        
+
+        marker_50037fd0ad2e609433f589cce090462b.bindPopup(popup_300bae0504fb45b19b970be4cda4c7d5)
+        ;
+
+        
+    
+    
+            var marker_9c262b638ea1cab94f18d3f1b73e2fad = L.marker(
+                [40.32633, -3.72049],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_a7c3531443d164df906951b4d70b850c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_660f414f5bf8ab0bbd5347f9bad93476 = $(`<div id="html_660f414f5bf8ab0bbd5347f9bad93476" style="width: 100.0%; height: 100.0%;">Centro Comercial Bulevar Getafe</div>`)[0];
+            popup_a7c3531443d164df906951b4d70b850c.setContent(html_660f414f5bf8ab0bbd5347f9bad93476);
+        
+
+        marker_9c262b638ea1cab94f18d3f1b73e2fad.bindPopup(popup_a7c3531443d164df906951b4d70b850c)
+        ;
+
+        
+    
+    
+            var marker_a962abbefae96b64ab84dc8e853cc86b = L.marker(
+                [40.329799, -3.728639],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_02f6d2056c2282a7d67fb484e39fc2d9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5cbde12097b76ea4a9d9785893fe9351 = $(`<div id="html_5cbde12097b76ea4a9d9785893fe9351" style="width: 100.0%; height: 100.0%;">Centro Comercial El Bercial</div>`)[0];
+            popup_02f6d2056c2282a7d67fb484e39fc2d9.setContent(html_5cbde12097b76ea4a9d9785893fe9351);
+        
+
+        marker_a962abbefae96b64ab84dc8e853cc86b.bindPopup(popup_02f6d2056c2282a7d67fb484e39fc2d9)
+        ;
+
+        
+    
+    
+            var marker_5720c5e3b6c03ff02453d889290365af = L.marker(
+                [40.3315, -3.76],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_f8bc00cf2561c97c1848faff3229bd40 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bc4aa9d4c77e033537479aaeb3a1ee0e = $(`<div id="html_bc4aa9d4c77e033537479aaeb3a1ee0e" style="width: 100.0%; height: 100.0%;">Centro Comercial Las Palmeras</div>`)[0];
+            popup_f8bc00cf2561c97c1848faff3229bd40.setContent(html_bc4aa9d4c77e033537479aaeb3a1ee0e);
+        
+
+        marker_5720c5e3b6c03ff02453d889290365af.bindPopup(popup_f8bc00cf2561c97c1848faff3229bd40)
+        ;
+
+        
+    
+    
+            var marker_d3da9702a305bc27dc3f2ce537dd6527 = L.marker(
+                [40.339577, -3.732927],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_0e90bed587afd2a322785c7ed841c4d9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_005114dca0c25b67561085cadff3d595 = $(`<div id="html_005114dca0c25b67561085cadff3d595" style="width: 100.0%; height: 100.0%;">Centro Comercial Parque Sur</div>`)[0];
+            popup_0e90bed587afd2a322785c7ed841c4d9.setContent(html_005114dca0c25b67561085cadff3d595);
+        
+
+        marker_d3da9702a305bc27dc3f2ce537dd6527.bindPopup(popup_0e90bed587afd2a322785c7ed841c4d9)
+        ;
+
+        
+    
+    
+            var marker_d8fc104018a4ac4b61307a1b43995e38 = L.marker(
+                [40.36371, -3.73749],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_1b8a807baa8452239861e65444f98346 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f7aeb07c9ac76140a0232f5839eb6f7f = $(`<div id="html_f7aeb07c9ac76140a0232f5839eb6f7f" style="width: 100.0%; height: 100.0%;">Centro Comercial Islazul</div>`)[0];
+            popup_1b8a807baa8452239861e65444f98346.setContent(html_f7aeb07c9ac76140a0232f5839eb6f7f);
+        
+
+        marker_d8fc104018a4ac4b61307a1b43995e38.bindPopup(popup_1b8a807baa8452239861e65444f98346)
+        ;
+
+        
+    
+    
+            var marker_c9aeca50ff8fa233057e61db6a6a3402 = L.marker(
+                [40.34472, -3.75899],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_7337489a6e7655d8e3789fcc11de007f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b3504406d91f6eb302ad02935e43bff6 = $(`<div id="html_b3504406d91f6eb302ad02935e43bff6" style="width: 100.0%; height: 100.0%;">Centro Comercial Plaza Nueva (Leganés)</div>`)[0];
+            popup_7337489a6e7655d8e3789fcc11de007f.setContent(html_b3504406d91f6eb302ad02935e43bff6);
+        
+
+        marker_c9aeca50ff8fa233057e61db6a6a3402.bindPopup(popup_7337489a6e7655d8e3789fcc11de007f)
+        ;
+
+        
+    
+    
+            var marker_d0d0a956e87211642953a6b968560385 = L.marker(
+                [40.27219, -3.69738],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_5cbad332a1b028954743378f76ba5884 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4332a22d194e035248e835f410ee27d5 = $(`<div id="html_4332a22d194e035248e835f410ee27d5" style="width: 100.0%; height: 100.0%;">Nassica Centro Comercial</div>`)[0];
+            popup_5cbad332a1b028954743378f76ba5884.setContent(html_4332a22d194e035248e835f410ee27d5);
+        
+
+        marker_d0d0a956e87211642953a6b968560385.bindPopup(popup_5cbad332a1b028954743378f76ba5884)
+        ;
+
+        
+    
+    
+            var marker_b14aace2c002412cf153d07fa95e1537 = L.marker(
+                [40.3395, -3.764],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_732e937b241c5587d0adc4372ea1018e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ab450dc8ae00e706e58264f970c3b621 = $(`<div id="html_ab450dc8ae00e706e58264f970c3b621" style="width: 100.0%; height: 100.0%;">Sambil Madrid (Leganés norte)</div>`)[0];
+            popup_732e937b241c5587d0adc4372ea1018e.setContent(html_ab450dc8ae00e706e58264f970c3b621);
+        
+
+        marker_b14aace2c002412cf153d07fa95e1537.bindPopup(popup_732e937b241c5587d0adc4372ea1018e)
+        ;
+
+        
+    
+    
+            var marker_95168701dfa2e858cb72da97ef988e82 = L.marker(
+                [40.3345, -3.825],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_0ee5b2b965e0c37f0a18eca83564199e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_154983f237052b0d561b110d106da17d = $(`<div id="html_154983f237052b0d561b110d106da17d" style="width: 100.0%; height: 100.0%;">Outlet San José de Valderas (Alcorcón)</div>`)[0];
+            popup_0ee5b2b965e0c37f0a18eca83564199e.setContent(html_154983f237052b0d561b110d106da17d);
+        
+
+        marker_95168701dfa2e858cb72da97ef988e82.bindPopup(popup_0ee5b2b965e0c37f0a18eca83564199e)
+        ;
+
+        
+    
+    
+            var marker_394b228a591e7384ff42e4ddb8434840 = L.marker(
+                [40.33868, -3.8425],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_e84ff18eecfbb2970a8ee5fe12744de8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4b1747ff93d9ca0c3d0c12eb5f1db3c1 = $(`<div id="html_4b1747ff93d9ca0c3d0c12eb5f1db3c1" style="width: 100.0%; height: 100.0%;">Centro Comercial Tres Aguas (Alcorcón)</div>`)[0];
+            popup_e84ff18eecfbb2970a8ee5fe12744de8.setContent(html_4b1747ff93d9ca0c3d0c12eb5f1db3c1);
+        
+
+        marker_394b228a591e7384ff42e4ddb8434840.bindPopup(popup_e84ff18eecfbb2970a8ee5fe12744de8)
+        ;
+
+        
+    
+    
+            var marker_d70e07c7da37ba8e985d0a721d4b7503 = L.marker(
+                [40.33970455, -3.847627753],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_d2afd45caf85f39b6badeda5df4f02fd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_50bfcc6d63f44d21cd257b71942bb0ea = $(`<div id="html_50bfcc6d63f44d21cd257b71942bb0ea" style="width: 100.0%; height: 100.0%;">Centro Comercial X-Madrid (Alcorcón)</div>`)[0];
+            popup_d2afd45caf85f39b6badeda5df4f02fd.setContent(html_50bfcc6d63f44d21cd257b71942bb0ea);
+        
+
+        marker_d70e07c7da37ba8e985d0a721d4b7503.bindPopup(popup_d2afd45caf85f39b6badeda5df4f02fd)
+        ;
+
+        
+    
+    
+            var marker_b06d3908c1abdca5ce1b5697c42523ae = L.marker(
+                [40.427, -3.879],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_b0623131ca2b637cfbd958f54ffe5d78 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6c8a1eb523a47024c457f229caff0b72 = $(`<div id="html_6c8a1eb523a47024c457f229caff0b72" style="width: 100.0%; height: 100.0%;">Centro Comercial Centro Oeste (Boadilla del Monte)</div>`)[0];
+            popup_b0623131ca2b637cfbd958f54ffe5d78.setContent(html_6c8a1eb523a47024c457f229caff0b72);
+        
+
+        marker_b06d3908c1abdca5ce1b5697c42523ae.bindPopup(popup_b0623131ca2b637cfbd958f54ffe5d78)
+        ;
+
+        
+    
+    
+            var marker_e88a47e734ec7c7367743b5e1dca7ce3 = L.marker(
+                [40.426, -3.883],
+                {}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+        
+    
+        var popup_f51f2b696129ed2f97c053cbbd43401a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cdeb438c3d1ad2c1db56fa2726296fff = $(`<div id="html_cdeb438c3d1ad2c1db56fa2726296fff" style="width: 100.0%; height: 100.0%;">Centro Comercial Equinoccio Park (Boadilla del Monte)</div>`)[0];
+            popup_f51f2b696129ed2f97c053cbbd43401a.setContent(html_cdeb438c3d1ad2c1db56fa2726296fff);
+        
+
+        marker_e88a47e734ec7c7367743b5e1dca7ce3.bindPopup(popup_f51f2b696129ed2f97c053cbbd43401a)
+        ;
+
+        
+    
+    
+            var layer_control_dca57fea2baed1807811fb311b514806 = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_c288fe08e4b265fbb98654033b441b02,
+                    "Esri Satellite" : tile_layer_0d4e21c21069a0f0c7ff9b1d840153fe,
+                },
+                overlays :  {
+                },
+            };
+            L.control.layers(
+                layer_control_dca57fea2baed1807811fb311b514806.base_layers,
+                layer_control_dca57fea2baed1807811fb311b514806.overlays,
+                {"autoZIndex": true, "collapsed": true, "position": "topright"}
+            ).addTo(map_85b5d6021d65b476831100cb826742a7);
+            tile_layer_0d4e21c21069a0f0c7ff9b1d840153fe.remove();
+        
+
+    var marker_Leroy_Merlin_Getafe = L.marker([40.27055, -3.69892], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_Leroy_Merlin_Getafe.bindPopup("Leroy Merlin Getafe");
+    
+    var marker_Brico_Depôt_Getafe = L.marker([40.31448, -3.7086], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_Brico_Depôt_Getafe.bindPopup("Brico Depôt Getafe");
+    
+    var marker_Leroy_Merlin_Leganés = L.marker([40.33125, -3.76837], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_Leroy_Merlin_Leganés.bindPopup("Leroy Merlin Leganés");
+    
+    var marker_RBS_Césped_Artificial_(Alcorcón) = L.marker([40.35855, -3.81428], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_RBS_Césped_Artificial_(Alcorcón).bindPopup("RBS Césped Artificial (Alcorcón)");
+    
+    var marker_Ibercésped_(Villaviciosa_de_Odón) = L.marker([40.38132, -3.99214], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_Ibercésped_(Villaviciosa_de_Odón).bindPopup("Ibercésped (Villaviciosa de Odón)");
+    
+    var marker_Leroy_Merlin_Majadahonda = L.marker([40.48514, -3.87673], {
+        icon: L.AwesomeMarkers.icon({
+            icon: 'shopping-cart',
+            markerColor: 'green',
+            prefix: 'fa'
+        })
+    }).addTo(map_85b5d6021d65b476831100cb826742a7);
+
+    marker_Leroy_Merlin_Majadahonda.bindPopup("Leroy Merlin Majadahonda");
+    </script>
+</html>
